@@ -6,7 +6,7 @@
 [plugin]
 id = "anim-library"
 name = "Библиотека Animation"
-version = "0.4.1"
+version = "0.4.2"
 description = "Библиотека Animation — A catalogue of movements and emotions for your desktop avatar. Comes with a ready-made set of standard animations (gestures, dances, idle movements) that work right after installation. Supports importing user files: you can upload your own animations to the library and expand the character's collection."
 author = "Mio"
 license = "MIT"

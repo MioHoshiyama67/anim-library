@@ -36,7 +36,7 @@ class ManifestTests(unittest.TestCase):
         plugin = self.data["plugin"]
         self.assertEqual(plugin["id"], "anim-library")
         self.assertEqual(plugin["name"], "Библиотека Animation")
-        self.assertEqual(plugin["version"], "0.4.1")
+        self.assertEqual(plugin["version"], "0.4.2")
         self.assertEqual(plugin["author"], "Mio")
         self.assertEqual(plugin["license"], "MIT")
         # Базовое описание карточки каталога — английское; русский текст живёт в locales/ru.json.
@@ -59,9 +59,11 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(en["listing.name"], plugin["name"])
         self.assertEqual(en["listing.description"], plugin["description"])
         self.assertEqual(ru["listing.name"], plugin["name"])
-        # русская карточка: русский блок, две пустые строки, затем английский блок
+        # русская карточка: русский блок, затем английский в той же строке —
+        # переводы строк реестр считает управляющими символами (E_METADATA_UNSAFE_TEXT)
         self.assertTrue(ru["listing.description"].startswith("Библиотека Animation — Каталог"))
-        self.assertIn("\n\n\nБиблиотека Animation — A catalogue", ru["listing.description"])
+        self.assertNotIn("\n", ru["listing.description"])
+        self.assertIn("персонажа. Библиотека Animation — A catalogue", ru["listing.description"])
 
     def test_entry(self):
         entry = self.data["entry"]
