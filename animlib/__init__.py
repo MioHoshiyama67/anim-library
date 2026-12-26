@@ -9,7 +9,7 @@ from __future__ import annotations
 PLUGIN_ID = "anim-library"
 DISPLAY_NAME = "Библиотека Animation"
 AUTHOR = "Mio"
-VERSION = "0.4.2"
+VERSION = "0.4.3"
 __version__ = VERSION
 
 __all__ = ["PLUGIN_ID", "DISPLAY_NAME", "AUTHOR", "VERSION", "__version__"]

@@ -36,7 +36,7 @@ class ManifestTests(unittest.TestCase):
         plugin = self.data["plugin"]
         self.assertEqual(plugin["id"], "anim-library")
         self.assertEqual(plugin["name"], "Библиотека Animation")
-        self.assertEqual(plugin["version"], "0.4.2")
+        self.assertEqual(plugin["version"], "0.4.3")
         self.assertEqual(plugin["author"], "Mio")
         self.assertEqual(plugin["license"], "MIT")
         # Базовое описание карточки каталога — английское; русский текст живёт в locales/ru.json.
