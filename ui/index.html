@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Библиотека Animation</title>
+  <script src="http://astra-plugin.localhost/bridge/astra-bridge.js"></script>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="top">
+      <div class="brand">
+        <img class="brand-icon" src="icon.svg" alt="" width="44" height="44">
+        <div class="brand-text">
+          <h1>Библиотека Animation</h1>
+          <p class="sub" id="brand-sub">Готовые CC0-клипы, проверка на модели и свои анимации</p>
+          <p class="brand-author" id="brand-ver">Mio · 0.4.1</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div id="set-status" class="set-status" role="status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span><span id="set-status-text">Проверяем набор…</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Разделы библиотеки Animation">
+      <button class="tab" type="button" role="tab" id="tab-library" data-screen="library" aria-controls="screen-library" aria-selected="true">Библиотека</button>
+      <button class="tab" type="button" role="tab" id="tab-preview" data-screen="preview" aria-controls="screen-preview" aria-selected="false">Проверить на модели</button>
+      <button class="tab" type="button" role="tab" id="tab-import" data-screen="import" aria-controls="screen-import" aria-selected="false">Добавить свои</button>
+      <span class="tab-space"></span>
+      <span class="tab-note" id="period-note" title="Часть суток, по которой собираются варианты автозапуска"></span>
+    </nav>
+
+    <div id="play-status" class="play-status" role="status" aria-live="polite">
+      <span class="play-dot" aria-hidden="true"></span>
+      <span id="play-status-text">Сейчас: проверяем состояние аватара…</span>
+    </div>
+
+    <div id="companion-warn" class="callout warn" role="status" hidden></div>
+    <div id="banners" class="banners" aria-live="assertive"></div>
+
+    <!-- ── Экран «Библиотека» ─────────────────────────────────────────── -->
+    <section class="screen" id="screen-library" role="tabpanel" aria-labelledby="tab-library">
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="Поиск: название, теги, id…" autocomplete="off" spellcheck="false" aria-label="Поиск по библиотеке">
+          <button id="search-clear" class="icon-btn" type="button" title="Очистить поиск" aria-label="Очистить поиск" hidden>✕</button>
+        </div>
+        <label class="check"><input type="checkbox" id="only-fit"><span>только подходящие моей модели</span></label>
+        <label class="check"><input type="checkbox" id="only-local"><span>только локальные</span></label>
+        <span class="counter" id="counter" role="status" aria-live="polite">Показано 0 из 0</span>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Категории"></div>
+      <div id="library-warnings" class="callout warn" hidden></div>
+      <div id="dance-window" class="dance-window" hidden></div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="grid-empty" hidden>
+        <p class="empty-title">Ничего не найдено</p>
+        <p class="hint" id="grid-empty-hint">Попробуйте изменить фильтры или поиск.</p>
+        <button class="btn" type="button" id="reset-filters">Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <!-- ── Экран «Проверить на модели» ────────────────────────────────── -->
+    <section class="screen" id="screen-preview" role="tabpanel" aria-labelledby="tab-preview" hidden>
+      <div class="panel" id="model-panel">
+        <div class="panel-head">
+          <h2>Текущая модель</h2>
+          <span class="row" style="margin-top:0">
+            <button class="btn ghost small" type="button" id="model-reload" title="Сбросить зависший аватар и загрузить модель заново">Сбросить и загрузить заново</button>
+            <button class="btn ghost small" type="button" id="model-refresh" title="Перечитать модель и морфы">Обновить сведения</button>
+          </span>
+        </div>
+        <div id="model-info" class="model-info">Загрузка…</div>
+      </div>
+
+      <div class="cols">
+        <div class="panel" id="preview-panel">
+          <div class="panel-head"><h2>Проверить клип на модели</h2></div>
+          <label class="field" for="preview-clip">Клип из библиотеки
+            <select id="preview-clip" aria-label="Клип для проверки"></select>
+          </label>
+          <div id="preview-clip-card" class="preview-clip-card"></div>
+          <div class="preview-options">
+            <label class="check" for="preview-loop">
+              <input type="checkbox" id="preview-loop" checked>
+              <span>Зациклить показ</span>
+              <span class="pill good">рекомендуется</span>
+            </label>
+            <span class="hint" id="preview-loop-hint">Рекомендуется: модель успеет прогрузиться, и вы рассмотрите клип целиком. Цикл повторяет клип с начала; остановить — кнопкой «Остановить показ».</span>
+          </div>
+          <div class="row wrap">
+            <button class="btn primary" type="button" id="preview-play">Показать на модели</button>
+            <button class="btn" type="button" id="preview-stop" title="Остановить показ и вернуть аватар в обычную стойку ожидания" disabled>Остановить показ</button>
+            <button class="btn ghost" type="button" id="preview-reload" title="Сбросить зависший аватар и загрузить модель заново">Обновить модель</button>
+          </div>
+          <div class="row wrap preview-rate-row">
+            <span class="hint">Оценка для этой модели:</span>
+            <button class="btn good" type="button" id="rate-fit">Подходит</button>
+            <button class="btn bad" type="button" id="rate-unfit">Не подходит</button>
+          </div>
+          <div id="preview-status" class="status-line" role="status" aria-live="polite"></div>
+          <details id="preview-log" class="log-box" hidden>
+            <summary>Подробности перезапуска</summary>
+            <pre id="preview-log-text"></pre>
+          </details>
+          <p class="hint">Аватар перезапустится на несколько секунд и сыграет выбранный клип вместо приветствия. С зацикливанием (включено по умолчанию) клип играет по кругу, пока вы не нажмёте «Остановить показ»; без него — один раз, затем аватар возвращается в обычную стойку ожидания. Если движок не сможет прочитать клип, библиотека перезапустит аватара в обычную стойку и покажет причину. Оценка сохраняется в профиль текущей модели: «Не подходит» скрывает клип при фильтре «только подходящие моей модели».</p>
+          <h3 class="subhead">Привязки клипа</h3>
+          <div id="preview-binding" class="preview-binding"></div>
+          <p class="hint">Плавность (fade), темп танца и «сама от скуки» меняются кнопкой ⚙ на карточке клипа. Танцы под музыку целиком (список, темпы, скорость, частота смены) настраиваются в «Контроллере Animation» → «Танцы под музыку»; здесь показано, что выбрано.</p>
+        </div>
+
+        <div class="panel" id="emotion-panel">
+          <div class="panel-head">
+            <h2>Эмоции и мимика</h2>
+            <button class="btn ghost small" type="button" id="emotion-reset" title="Убрать слои мимики и вернуться к покою">В нейтраль</button>
+          </div>
+          <div class="emotion-buttons" id="emotion-buttons" role="group" aria-label="Эмоция для проверки"></div>
+          <div class="row wrap emotion-controls">
+            <label class="field slider-field" for="emotion-weight">Сила мимики: <b id="emotion-weight-val">0.60</b>
+              <input id="emotion-weight" type="range" min="0.4" max="0.8" step="0.05" value="0.6">
+            </label>
+            <label class="field small" for="emotion-timeout">Таймаут, с
+              <input id="emotion-timeout" type="number" min="1" max="30" step="0.5" value="4">
+            </label>
+            <button class="btn primary" type="button" id="emotion-test">Проверить эмоцию</button>
+          </div>
+          <div id="emotion-result" class="result" role="status" aria-live="polite"></div>
+          <h3 class="subhead">Какой морф модели считать эмоцией</h3>
+          <p class="hint">Если у модели свои названия морфов или нужного пресета нет, выберите морф вручную — привязка сохранится в профиль этой модели. Каналы глаз (моргание, взгляд) и губы недоступны: мимика эмоций их не трогает.</p>
+          <div id="morph-bindings" class="morph-bindings"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Экран «Добавить свои» ──────────────────────────────────────── -->
+    <section class="screen" id="screen-import" role="tabpanel" aria-labelledby="tab-import" hidden>
+      <div class="panel">
+        <div class="panel-head"><h2>Добавить свои анимации</h2></div>
+        <p class="hint">Файлы <code>.glb</code>, <code>.vrma</code> или <code>.fbx</code> остаются на этом компьютере и попадают в папку <b>«Мои анимации»</b> (<code>packs/local/moi_animatsii/</code>, отметка <code>local_only: true</code>, в раздачу не попадают). При импорте нужно указать только название анимации в наборе. Для файла со списком анимаций внутри отметьте нужные клипы.</p>
+        <div class="row wrap upload-row">
+          <label class="btn primary file-btn" for="import-files">Выбрать файлы…
+            <input id="import-files" type="file" accept=".glb,.vrma,.fbx" multiple>
+          </label>
+          <span class="hint">Можно выбрать сразу несколько файлов; большой файл передаётся по частям.</span>
+        </div>
+        <div id="import-progress" class="status-line" role="status" aria-live="polite"></div>
+        <div id="import-files-list" class="import-list"></div>
+        <div id="import-form" class="import-form" hidden>
+          <div class="hint">Все импортированные анимации сохраняются в папку «Мои анимации».</div>
+          <div class="row wrap">
+            <button class="btn primary" type="button" id="import-commit">Импортировать выбранные</button>
+            <button class="btn ghost" type="button" id="import-clear">Очистить</button>
+          </div>
+          <div id="import-result" class="result" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>Подборка: экспорт и импорт одним JSON</h2></div>
+        <p class="hint">JSON содержит включённые клипы и их привязки. Импорт заменит текущий выбор включённых клипов на подборку; клипы, которых нет в библиотеке, будут пропущены и перечислены.</p>
+        <div class="row wrap">
+          <button class="btn" type="button" id="selection-export">Показать JSON подборки</button>
+          <button class="btn ghost" type="button" id="selection-copy">Копировать</button>
+          <label class="btn ghost file-btn" for="selection-file">Загрузить .json
+            <input id="selection-file" type="file" accept=".json,application/json">
+          </label>
+          <button class="btn primary" type="button" id="selection-import">Применить подборку</button>
+        </div>
+        <textarea id="selection-text" rows="7" spellcheck="false" placeholder="Здесь появится JSON подборки, или вставьте сюда JSON для импорта…" aria-label="JSON подборки"></textarea>
+        <div id="selection-result" class="result" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── Окно привязок (шестерёнка на карточке) ───────────────────────── -->
+  <div class="overlay" id="bindings-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bindings-title" tabindex="-1">
+      <div class="modal-head">
+        <div>
+          <h2 id="bindings-title">Настройки клипа</h2>
+          <div class="state-code" id="bindings-state"></div>
+        </div>
+        <button class="icon-btn" type="button" id="bindings-close" title="Закрыть" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body" id="bindings-body"></div>
+      <div class="modal-foot">
+        <button class="btn ghost" type="button" id="bindings-reset" title="Вернуть плавность и автозапуск как в каталоге">Сбросить к каталогу</button>
+        <span class="tab-space"></span>
+        <button class="btn ghost" type="button" id="bindings-cancel">Отмена</button>
+        <button class="btn primary" type="button" id="bindings-save">Сохранить</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

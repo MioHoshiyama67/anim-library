@@ -1,0 +1,38 @@
+# «Библиотека Animation» (anim-library) — работает через «Контроллер Animation» (anim-studio-plus).
+# Плагин не меняет оригинальный Anim Studio: клипы и состояния as_lib_* пишутся
+# отдельным блоком в набор контроллера (animpacks/anim-studio-plus), а темпы танцев и
+# «сама от скуки» — в раздел lib файла studio.json контроллера.
+
+[plugin]
+id = "anim-library"
+name = "Библиотека Animation"
+version = "0.4.1"
+description = "Библиотека Animation — A catalogue of movements and emotions for your desktop avatar. Comes with a ready-made set of standard animations (gestures, dances, idle movements) that work right after installation. Supports importing user files: you can upload your own animations to the library and expand the character's collection."
+author = "Mio"
+license = "MIT"
+icon = "icon.png"
+[entry]
+command = "python"
+args = ["-u", "main.py"]
+runtimes = ["python"]
+
+[capabilities]
+tools = true
+ui_contributions = true
+
+# Исходящие вызовы к Astra (fire_trigger, send_chat_message, push_to_ui и т. п.).
+# Библиотека не делает ни одного такого вызова: вкладка общается с плагином через
+# CallFromUi (это capability ui_contributions, а не permission), а файлы читает и
+# пишет напрямую в своей папке и в папке персонажей Astra. Поэтому список пуст.
+# Манифестной зависимости от «Контроллера Animation» в Astra 0.2.8 нет (секция
+# [dependencies] не читается), поэтому наличие напарника проверяется в коде
+# (animlib/app.py: _companion_status) и показывается в интерфейсе.
+[permissions]
+
+[platform]
+os = []
+arch = []
+
+[bundle]
+schema = "astra.bundle/2"
+target = "noarch"

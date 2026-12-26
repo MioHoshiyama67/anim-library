@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "pack": "kaykit-adventurers",
+ "name": "KayKit Adventurers 2.0 (CC0)",
+ "author": "Kay Lousberg",
+ "license": "CC0-1.0",
+ "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+ "categories": {
+  "combat": {
+   "title": "Игры и бой"
+  },
+  "idle": {
+   "title": "Безделие и стойки"
+  },
+  "spawn": {
+   "title": "Появление"
+  },
+  "walking": {
+   "title": "Ходьба и бег"
+  },
+  "work": {
+   "title": "Работа"
+  },
+  "workout": {
+   "title": "Зарядка и движение"
+  }
+ },
+ "clips": [
+  {
+   "id": "kay_death_a",
+   "state": "as_lib_kay_death_a",
+   "title": "Падение A",
+   "title_en": "Death_A",
+   "file": "combat/Death_A.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "death"
+   ],
+   "duration": 0.8,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_death_b",
+   "state": "as_lib_kay_death_b",
+   "title": "Падение B",
+   "title_en": "Death_B",
+   "file": "combat/Death_B.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "death"
+   ],
+   "duration": 2.63,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_hit_a",
+   "state": "as_lib_kay_hit_a",
+   "title": "Попадание A",
+   "title_en": "Hit_A",
+   "file": "combat/Hit_A.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "hit"
+   ],
+   "duration": 0.67,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_hit_b",
+   "state": "as_lib_kay_hit_b",
+   "title": "Попадание B",
+   "title_en": "Hit_B",
+   "file": "combat/Hit_B.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "hit"
+   ],
+   "duration": 0.87,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_idle_a",
+   "state": "as_lib_kay_idle_a",
+   "title": "Стойка A",
+   "title_en": "Idle_A",
+   "file": "idle/Idle_A.glb",
+   "category": "idle",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "idle"
+   ],
+   "duration": 1.07,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_idle_b",
+   "state": "as_lib_kay_idle_b",
+   "title": "Стойка B",
+   "title_en": "Idle_B",
+   "file": "idle/Idle_B.glb",
+   "category": "idle",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "idle"
+   ],
+   "duration": 2.13,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_interact",
+   "state": "as_lib_kay_interact",
+   "title": "Взаимодействие",
+   "title_en": "Interact",
+   "file": "work/Interact.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "interact"
+   ],
+   "duration": 1.3,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_pickup",
+   "state": "as_lib_kay_pickup",
+   "title": "Поднимает",
+   "title_en": "PickUp",
+   "file": "work/PickUp.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "pickup"
+   ],
+   "duration": 1.3,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_spawn_air",
+   "state": "as_lib_kay_spawn_air",
+   "title": "Появление (с воздуха)",
+   "title_en": "Spawn_Air",
+   "file": "spawn/Spawn_Air.glb",
+   "category": "spawn",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "spawn"
+   ],
+   "duration": 1.3,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_spawn_ground",
+   "state": "as_lib_kay_spawn_ground",
+   "title": "Появление (на земле)",
+   "title_en": "Spawn_Ground",
+   "file": "spawn/Spawn_Ground.glb",
+   "category": "spawn",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "spawn"
+   ],
+   "duration": 1.3,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_throw",
+   "state": "as_lib_kay_throw",
+   "title": "Бросает",
+   "title_en": "Throw",
+   "file": "work/Throw.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "throw"
+   ],
+   "duration": 1.37,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_use_item",
+   "state": "as_lib_kay_use_item",
+   "title": "Использует предмет",
+   "title_en": "Use_Item",
+   "file": "work/Use_Item.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "use"
+   ],
+   "duration": 1.6,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_jump_full_long",
+   "state": "as_lib_kay_jump_full_long",
+   "title": "Прыжок длинный",
+   "title_en": "Jump_Full_Long",
+   "file": "workout/Jump_Full_Long.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "high",
+   "tags": [
+    "jump"
+   ],
+   "duration": 2.33,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_jump_full_short",
+   "state": "as_lib_kay_jump_full_short",
+   "title": "Прыжок короткий",
+   "title_en": "Jump_Full_Short",
+   "file": "workout/Jump_Full_Short.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 1.17,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_jump_idle",
+   "state": "as_lib_kay_jump_idle",
+   "title": "Прыжок на месте",
+   "title_en": "Jump_Idle",
+   "file": "workout/Jump_Idle.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 1.07,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_jump_land",
+   "state": "as_lib_kay_jump_land",
+   "title": "Приземление",
+   "title_en": "Jump_Land",
+   "file": "workout/Jump_Land.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 0.67,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_jump_start",
+   "state": "as_lib_kay_jump_start",
+   "title": "Начало прыжка",
+   "title_en": "Jump_Start",
+   "file": "workout/Jump_Start.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 0.6,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_running_a",
+   "state": "as_lib_kay_running_a",
+   "title": "Бег A",
+   "title_en": "Running_A",
+   "file": "walking/Running_A.glb",
+   "category": "walking",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "run"
+   ],
+   "duration": 0.8,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_running_b",
+   "state": "as_lib_kay_running_b",
+   "title": "Бег B",
+   "title_en": "Running_B",
+   "file": "walking/Running_B.glb",
+   "category": "walking",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "run"
+   ],
+   "duration": 0.8,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_walking_a",
+   "state": "as_lib_kay_walking_a",
+   "title": "Шаг A",
+   "title_en": "Walking_A",
+   "file": "walking/Walking_A.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "walk"
+   ],
+   "duration": 1.07,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_walking_b",
+   "state": "as_lib_kay_walking_b",
+   "title": "Шаг B",
+   "title_en": "Walking_B",
+   "file": "walking/Walking_B.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "walk"
+   ],
+   "duration": 1.07,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  },
+  {
+   "id": "kay_walking_c",
+   "state": "as_lib_kay_walking_c",
+   "title": "Шаг C (быстро)",
+   "title_en": "Walking_C",
+   "file": "walking/Walking_C.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "walk"
+   ],
+   "duration": 1.6,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Kay Lousberg",
+   "source": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+   "local_only": false
+  }
+ ]
+}

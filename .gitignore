@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+*.astraplugin
+MANIFEST.json
+.pytest_cache/
+.DS_Store
+Thumbs.db

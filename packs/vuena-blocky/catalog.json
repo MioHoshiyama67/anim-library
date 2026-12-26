@@ -1,0 +1,299 @@
+{
+ "schema": 1,
+ "pack": "vuena-blocky",
+ "name": "Vuena Blocky Characters (CC0)",
+ "author": "Vuena",
+ "license": "CC0-1.0",
+ "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+ "categories": {
+  "combat": {
+   "title": "Игры и бой"
+  },
+  "dances": {
+   "title": "Танцы"
+  },
+  "emotions": {
+   "title": "Эмоции"
+  },
+  "greeting": {
+   "title": "Приветствие"
+  },
+  "idle": {
+   "title": "Безделие и стойки"
+  },
+  "walking": {
+   "title": "Ходьба и бег"
+  },
+  "workout": {
+   "title": "Зарядка и движение"
+  }
+ },
+ "clips": [
+  {
+   "id": "vu_idle",
+   "state": "as_lib_vu_idle",
+   "title": "Стойка ожидания",
+   "title_en": "idle",
+   "file": "idle/idle.glb",
+   "category": "idle",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "idle",
+    "base"
+   ],
+   "duration": 2.0,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_walk",
+   "state": "as_lib_vu_walk",
+   "title": "Шаг",
+   "title_en": "walk",
+   "file": "walking/walk.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "walk"
+   ],
+   "duration": 1.0,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_run",
+   "state": "as_lib_vu_run",
+   "title": "Бег",
+   "title_en": "run",
+   "file": "walking/run.glb",
+   "category": "walking",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "run"
+   ],
+   "duration": 0.6,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_jump",
+   "state": "as_lib_vu_jump",
+   "title": "Прыжок",
+   "title_en": "jump",
+   "file": "workout/jump.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 1.0,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_fall",
+   "state": "as_lib_vu_fall",
+   "title": "Падение",
+   "title_en": "fall",
+   "file": "workout/fall.glb",
+   "category": "workout",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "fall"
+   ],
+   "duration": 0.8,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_wave",
+   "state": "as_lib_vu_wave",
+   "title": "Машет рукой",
+   "title_en": "wave",
+   "file": "greeting/wave.glb",
+   "category": "greeting",
+   "mood": "happy",
+   "energy": "low",
+   "tags": [
+    "wave",
+    "greet"
+   ],
+   "duration": 1.6,
+   "loop": false,
+   "when": {
+    "greeting": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_punch",
+   "state": "as_lib_vu_punch",
+   "title": "Удар",
+   "title_en": "punch",
+   "file": "combat/punch.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "fight"
+   ],
+   "duration": 0.87,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_death",
+   "state": "as_lib_vu_death",
+   "title": "Падение",
+   "title_en": "death",
+   "file": "combat/death.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "death"
+   ],
+   "duration": 2.0,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_cheer",
+   "state": "as_lib_vu_cheer",
+   "title": "Радостный возглас",
+   "title_en": "cheer",
+   "file": "emotions/cheer.glb",
+   "category": "emotions",
+   "mood": "happy",
+   "energy": "med",
+   "tags": [
+    "cheer",
+    "joy"
+   ],
+   "duration": 1.0,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.2,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false
+  },
+  {
+   "id": "vu_dance",
+   "state": "as_lib_vu_dance",
+   "title": "Танец",
+   "title_en": "dance",
+   "file": "dances/dance.glb",
+   "category": "dances",
+   "mood": "fun",
+   "energy": "high",
+   "tags": [
+    "dance"
+   ],
+   "duration": 1.6,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "music": [
+     "slow",
+     "mid",
+     "fast"
+    ],
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Vuena",
+   "source": "https://github.com/Vuena/free-low-poly-characters-cc0",
+   "local_only": false,
+   "dance": {
+    "tempo": [
+     "slow",
+     "mid",
+     "fast"
+    ],
+    "reroll_secs": [
+     20,
+     35
+    ]
+   }
+  }
+ ]
+}

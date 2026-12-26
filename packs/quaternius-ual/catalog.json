@@ -1,0 +1,1169 @@
+{
+ "schema": 1,
+ "pack": "quaternius-ual",
+ "name": "Quaternius Universal Animation Library (Standard)",
+ "author": "Quaternius",
+ "license": "CC0-1.0",
+ "source": "https://quaternius.itch.io/universal-animation-library",
+ "note": "Только CC0. Mixamo и BOOTH сюда не входят — их пользователь добавляет сам.",
+ "categories": {
+  "dances": {
+   "title": "Танцы"
+  },
+  "idle": {
+   "title": "Безделие и стойки"
+  },
+  "sitting": {
+   "title": "Сидя"
+  },
+  "walking": {
+   "title": "Ходьба и бег"
+  },
+  "workout": {
+   "title": "Зарядка и движение"
+  },
+  "work": {
+   "title": "Работа"
+  },
+  "combat": {
+   "title": "Игры и бой"
+  },
+  "sleep": {
+   "title": "Сон"
+  },
+  "greeting": {
+   "title": "Приветствие"
+  }
+ },
+ "clips": [
+  {
+   "id": "ual_crouch_fwd_loop",
+   "state": "as_lib_ual_crouch_fwd_loop",
+   "title": "Присев, шаг вперёд",
+   "title_en": "Crouch_Fwd_Loop",
+   "file": "walking/Crouch_Fwd_Loop.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "crouch",
+    "walk"
+   ],
+   "duration": 2.0,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_crouch_idle_loop",
+   "state": "as_lib_ual_crouch_idle_loop",
+   "title": "Сидит на корточках",
+   "title_en": "Crouch_Idle_Loop",
+   "file": "sitting/Crouch_Idle_Loop.glb",
+   "category": "sitting",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "crouch",
+    "idle"
+   ],
+   "duration": 2.92,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_dance_loop",
+   "state": "as_lib_ual_dance_loop",
+   "title": "Танец",
+   "title_en": "Dance_Loop",
+   "file": "dances/Dance_Loop.glb",
+   "category": "dances",
+   "mood": "fun",
+   "energy": "high",
+   "tags": [
+    "dance",
+    "music"
+   ],
+   "duration": 1.0,
+   "loop": true,
+   "when": {
+    "on_bored": false,
+    "music": [
+     "slow",
+     "mid",
+     "fast"
+    ],
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false,
+   "dance": {
+    "tempo": [
+     "slow",
+     "mid",
+     "fast"
+    ],
+    "reroll_secs": [
+     20,
+     35
+    ]
+   }
+  },
+  {
+   "id": "ual_death01",
+   "state": "as_lib_ual_death01",
+   "title": "Падение",
+   "title_en": "Death01",
+   "file": "combat/Death01.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "death",
+    "game"
+   ],
+   "duration": 2.38,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_driving_loop",
+   "state": "as_lib_ual_driving_loop",
+   "title": "За рулём",
+   "title_en": "Driving_Loop",
+   "file": "work/Driving_Loop.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "car"
+   ],
+   "duration": 1.67,
+   "loop": true,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_fixing_kneeling",
+   "state": "as_lib_ual_fixing_kneeling",
+   "title": "Чинит стоя на колене",
+   "title_en": "Fixing_Kneeling",
+   "file": "work/Fixing_Kneeling.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "fix"
+   ],
+   "duration": 5.17,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_hit_chest",
+   "state": "as_lib_ual_hit_chest",
+   "title": "Попадание в корпус",
+   "title_en": "Hit_Chest",
+   "file": "combat/Hit_Chest.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "hit"
+   ],
+   "duration": 0.33,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_hit_head",
+   "state": "as_lib_ual_hit_head",
+   "title": "Попадание в голову",
+   "title_en": "Hit_Head",
+   "file": "combat/Hit_Head.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "hit"
+   ],
+   "duration": 0.42,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_idle_loop",
+   "state": "as_lib_ual_idle_loop",
+   "title": "Стойка ожидания",
+   "title_en": "Idle_Loop",
+   "file": "idle/Idle_Loop.glb",
+   "category": "idle",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "idle",
+    "base"
+   ],
+   "duration": 2.5,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_idle_talking_loop",
+   "state": "as_lib_ual_idle_talking_loop",
+   "title": "Стоит и говорит",
+   "title_en": "Idle_Talking_Loop",
+   "file": "idle/Idle_Talking_Loop.glb",
+   "category": "idle",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "talk",
+    "idle"
+   ],
+   "duration": 2.92,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_idle_torch_loop",
+   "state": "as_lib_ual_idle_torch_loop",
+   "title": "С факелом",
+   "title_en": "Idle_Torch_Loop",
+   "file": "idle/Idle_Torch_Loop.glb",
+   "category": "idle",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "torch"
+   ],
+   "duration": 1.25,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_interact",
+   "state": "as_lib_ual_interact",
+   "title": "Нажимает кнопку",
+   "title_en": "Interact",
+   "file": "work/Interact.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "interact"
+   ],
+   "duration": 2.0,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_jog_fwd_loop",
+   "state": "as_lib_ual_jog_fwd_loop",
+   "title": "Бег трусцой",
+   "title_en": "Jog_Fwd_Loop",
+   "file": "walking/Jog_Fwd_Loop.glb",
+   "category": "walking",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jog"
+   ],
+   "duration": 0.92,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_jump_land",
+   "state": "as_lib_ual_jump_land",
+   "title": "Приземление",
+   "title_en": "Jump_Land",
+   "file": "workout/Jump_Land.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 1.25,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_jump_loop",
+   "state": "as_lib_ual_jump_loop",
+   "title": "Прыжок на месте",
+   "title_en": "Jump_Loop",
+   "file": "workout/Jump_Loop.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "high",
+   "tags": [
+    "jump"
+   ],
+   "duration": 2.5,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_jump_start",
+   "state": "as_lib_ual_jump_start",
+   "title": "Запрыгивает",
+   "title_en": "Jump_Start",
+   "file": "workout/Jump_Start.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "jump"
+   ],
+   "duration": 1.33,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pickup_table",
+   "state": "as_lib_ual_pickup_table",
+   "title": "Берёт со стола",
+   "title_en": "PickUp_Table",
+   "file": "work/PickUp_Table.glb",
+   "category": "work",
+   "mood": "neutral",
+   "energy": "med",
+   "tags": [
+    "pickup"
+   ],
+   "duration": 0.83,
+   "loop": false,
+   "when": {
+    "work": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pistol_aim_down",
+   "state": "as_lib_ual_pistol_aim_down",
+   "title": "Пистолет вниз",
+   "title_en": "Pistol_Aim_Down",
+   "file": "combat/Pistol_Aim_Down.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "low",
+   "tags": [
+    "gun"
+   ],
+   "duration": 0.17,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pistol_aim_neutral",
+   "state": "as_lib_ual_pistol_aim_neutral",
+   "title": "Пистолет прямо",
+   "title_en": "Pistol_Aim_Neutral",
+   "file": "combat/Pistol_Aim_Neutral.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "low",
+   "tags": [
+    "gun"
+   ],
+   "duration": 0.17,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pistol_aim_up",
+   "state": "as_lib_ual_pistol_aim_up",
+   "title": "Пистолет вверх",
+   "title_en": "Pistol_Aim_Up",
+   "file": "combat/Pistol_Aim_Up.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "low",
+   "tags": [
+    "gun"
+   ],
+   "duration": 0.17,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pistol_idle_loop",
+   "state": "as_lib_ual_pistol_idle_loop",
+   "title": "Стоит с пистолетом",
+   "title_en": "Pistol_Idle_Loop",
+   "file": "combat/Pistol_Idle_Loop.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "low",
+   "tags": [
+    "gun"
+   ],
+   "duration": 1.67,
+   "loop": true,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pistol_reload",
+   "state": "as_lib_ual_pistol_reload",
+   "title": "Перезарядка",
+   "title_en": "Pistol_Reload",
+   "file": "combat/Pistol_Reload.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "gun"
+   ],
+   "duration": 1.67,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_pistol_shoot",
+   "state": "as_lib_ual_pistol_shoot",
+   "title": "Выстрел",
+   "title_en": "Pistol_Shoot",
+   "file": "combat/Pistol_Shoot.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "gun"
+   ],
+   "duration": 0.62,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_punch_cross",
+   "state": "as_lib_ual_punch_cross",
+   "title": "Удар прямой",
+   "title_en": "Punch_Cross",
+   "file": "combat/Punch_Cross.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "fight"
+   ],
+   "duration": 1.0,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_punch_enter",
+   "state": "as_lib_ual_punch_enter",
+   "title": "Встаёт в стойку",
+   "title_en": "Punch_Enter",
+   "file": "combat/Punch_Enter.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "fight"
+   ],
+   "duration": 0.83,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_punch_jab",
+   "state": "as_lib_ual_punch_jab",
+   "title": "Джеб",
+   "title_en": "Punch_Jab",
+   "file": "combat/Punch_Jab.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "fight"
+   ],
+   "duration": 0.83,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_push_loop",
+   "state": "as_lib_ual_push_loop",
+   "title": "Толкает",
+   "title_en": "Push_Loop",
+   "file": "workout/Push_Loop.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "push"
+   ],
+   "duration": 2.67,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_roll",
+   "state": "as_lib_ual_roll",
+   "title": "Кувырок",
+   "title_en": "Roll",
+   "file": "workout/Roll.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "high",
+   "tags": [
+    "roll"
+   ],
+   "duration": 1.46,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_roll_rm",
+   "state": "as_lib_ual_roll_rm",
+   "title": "Кувырок (зеркально)",
+   "title_en": "Roll_RM",
+   "file": "workout/Roll_RM.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "high",
+   "tags": [
+    "roll"
+   ],
+   "duration": 1.46,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sitting_enter",
+   "state": "as_lib_ual_sitting_enter",
+   "title": "Садится",
+   "title_en": "Sitting_Enter",
+   "file": "sitting/Sitting_Enter.glb",
+   "category": "sitting",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "sit"
+   ],
+   "duration": 1.29,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sitting_exit",
+   "state": "as_lib_ual_sitting_exit",
+   "title": "Встаёт",
+   "title_en": "Sitting_Exit",
+   "file": "sitting/Sitting_Exit.glb",
+   "category": "sitting",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "sit"
+   ],
+   "duration": 1.0,
+   "loop": false,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sitting_idle_loop",
+   "state": "as_lib_ual_sitting_idle_loop",
+   "title": "Сидит",
+   "title_en": "Sitting_Idle_Loop",
+   "file": "sitting/Sitting_Idle_Loop.glb",
+   "category": "sitting",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "sit",
+    "idle"
+   ],
+   "duration": 1.67,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sitting_talking_loop",
+   "state": "as_lib_ual_sitting_talking_loop",
+   "title": "Сидит и говорит",
+   "title_en": "Sitting_Talking_Loop",
+   "file": "sitting/Sitting_Talking_Loop.glb",
+   "category": "sitting",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "sit",
+    "talk"
+   ],
+   "duration": 2.92,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.35,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_spell_simple_enter",
+   "state": "as_lib_ual_spell_simple_enter",
+   "title": "Колдовство: вход",
+   "title_en": "Spell_Simple_Enter",
+   "file": "combat/Spell_Simple_Enter.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "magic"
+   ],
+   "duration": 0.5,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_spell_simple_exit",
+   "state": "as_lib_ual_spell_simple_exit",
+   "title": "Колдовство: выход",
+   "title_en": "Spell_Simple_Exit",
+   "file": "combat/Spell_Simple_Exit.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "med",
+   "tags": [
+    "magic"
+   ],
+   "duration": 0.42,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_spell_simple_idle_loop",
+   "state": "as_lib_ual_spell_simple_idle_loop",
+   "title": "Колдовство: стойка",
+   "title_en": "Spell_Simple_Idle_Loop",
+   "file": "combat/Spell_Simple_Idle_Loop.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "low",
+   "tags": [
+    "magic"
+   ],
+   "duration": 2.08,
+   "loop": true,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_spell_simple_shoot",
+   "state": "as_lib_ual_spell_simple_shoot",
+   "title": "Колдовство: выстрел",
+   "title_en": "Spell_Simple_Shoot",
+   "file": "combat/Spell_Simple_Shoot.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "magic"
+   ],
+   "duration": 0.5,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sprint_loop",
+   "state": "as_lib_ual_sprint_loop",
+   "title": "Спринт",
+   "title_en": "Sprint_Loop",
+   "file": "walking/Sprint_Loop.glb",
+   "category": "walking",
+   "mood": "energetic",
+   "energy": "high",
+   "tags": [
+    "sprint"
+   ],
+   "duration": 0.67,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_swim_fwd_loop",
+   "state": "as_lib_ual_swim_fwd_loop",
+   "title": "Плывёт",
+   "title_en": "Swim_Fwd_Loop",
+   "file": "workout/Swim_Fwd_Loop.glb",
+   "category": "workout",
+   "mood": "energetic",
+   "energy": "med",
+   "tags": [
+    "swim"
+   ],
+   "duration": 1.33,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_swim_idle_loop",
+   "state": "as_lib_ual_swim_idle_loop",
+   "title": "Лежит в воде",
+   "title_en": "Swim_Idle_Loop",
+   "file": "workout/Swim_Idle_Loop.glb",
+   "category": "workout",
+   "mood": "calm",
+   "energy": "low",
+   "tags": [
+    "swim"
+   ],
+   "duration": 3.33,
+   "loop": true,
+   "when": {
+    "on_bored": true,
+    "bored_rate": 0.15,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sword_attack",
+   "state": "as_lib_ual_sword_attack",
+   "title": "Удар мечом",
+   "title_en": "Sword_Attack",
+   "file": "combat/Sword_Attack.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "sword"
+   ],
+   "duration": 1.5,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sword_attack_rm",
+   "state": "as_lib_ual_sword_attack_rm",
+   "title": "Удар мечом (зеркально)",
+   "title_en": "Sword_Attack_RM",
+   "file": "combat/Sword_Attack_RM.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "high",
+   "tags": [
+    "sword"
+   ],
+   "duration": 1.5,
+   "loop": false,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_sword_idle",
+   "state": "as_lib_ual_sword_idle",
+   "title": "Стойка с мечом",
+   "title_en": "Sword_Idle",
+   "file": "combat/Sword_Idle.glb",
+   "category": "combat",
+   "mood": "tense",
+   "energy": "low",
+   "tags": [
+    "sword"
+   ],
+   "duration": 1.67,
+   "loop": true,
+   "when": {
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_walk_formal_loop",
+   "state": "as_lib_ual_walk_formal_loop",
+   "title": "Церемонный шаг",
+   "title_en": "Walk_Formal_Loop",
+   "file": "walking/Walk_Formal_Loop.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "walk"
+   ],
+   "duration": 1.33,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  },
+  {
+   "id": "ual_walk_loop",
+   "state": "as_lib_ual_walk_loop",
+   "title": "Шаг",
+   "title_en": "Walk_Loop",
+   "file": "walking/Walk_Loop.glb",
+   "category": "walking",
+   "mood": "neutral",
+   "energy": "low",
+   "tags": [
+    "walk"
+   ],
+   "duration": 1.33,
+   "loop": true,
+   "when": {
+    "walk": true,
+    "on_bored": false,
+    "time_of_day": "any"
+   },
+   "fade": 0.35,
+   "license": "CC0-1.0",
+   "author": "Quaternius",
+   "source": "https://quaternius.itch.io/universal-animation-library",
+   "local_only": false
+  }
+ ]
+}
